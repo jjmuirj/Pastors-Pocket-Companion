@@ -3848,5 +3848,55 @@ window.guides=[
    "Offer to help request a palliative care review. Ask about pain, breathlessness, depression and spiritual distress without predicting how the person will respond.\nIncrease presence: visits, communion, family involvement, church members sitting so family can rest. Abandonment fear needs bodies in chairs.\nInvolve family (with permission) so the senior hears from their own people that they are wanted, not a burden.\nFor Communion, follow CLB practice and the authorized order. Ask about the person’s wishes and check any swallowing concerns with the care team first.",
    "For immediate danger, call 911 now. In Canada, call or text 988 for suicide crisis support.\nSeek urgent medical assessment for uncontrolled pain, depression or delirium. Ask directly about immediate danger. Call 911 if someone may act on thoughts of suicide now. Offer ongoing visits and palliative support."
   ]
- }
+ },
+ {
+  "id": "guide-110",
+  "title": "When Calls for Help Go Unanswered",
+  "theme": "ANXIETY & FEAR",
+  "section": "theme-16",
+  "refs": [
+    "PROVERBS 18:17",
+    "PSALM 13:1",
+    "1 PETER 5:7",
+    "HEBREWS 13:5",
+    "PROVERBS 4:23",
+    "ROMANS 12:18"
+  ],
+  "intro": "Frustration, fear and uncertainty while waiting for a problem to be resolved.",
+  "parts": [
+    "You've reached out, left messages and waited for a response. The problem remains unresolved. Alongside the frustration, there may be a growing fear that you're being ignored, that no one cares, or that the situation will never be resolved.\n\nThe uncertainty itself can become more distressing than the original problem. When people are silent, our minds tend to fill that silence with the worst possible explanations.",
+    "What has happened so far? What requests have gone unanswered?\nWhat are you afraid the silence might mean? What do you actually know, and what are you assuming?\nWhat reasonable next step is still available to you?",
+    [
+      [
+        "PROVERBS 18:17",
+        "An account can seem convincing until we hear the other side. Our frustration is real, but we need not assume that our fears are facts or assign motives to others without evidence."
+      ],
+      [
+        "PSALM 13:1",
+        "David speaks honestly to God about his distress. We, too, can bring our frustration, disappointment and fear before our heavenly Father."
+      ],
+      [
+        "1 PETER 5:7",
+        "No concern is too small to bring before God. He invites us to cast our cares on Him because He cares for us."
+      ],
+      [
+        "HEBREWS 13:5",
+        "God's care is not measured by how quickly our problems are resolved. We have the assurance of His love in Christ, who gave Himself for us. Even when we cannot see how God is working, His promise remains: He will never leave or abandon us."
+      ],
+      [
+        "PROVERBS 4:23",
+        "Bitterness keeps replaying the offence. Anxiety keeps imagining the catastrophe. When those thoughts return, acknowledge them before God rather than continually rehearsing them."
+      ],
+      [
+        "ROMANS 12:18",
+        "As far as it depends on us, we are to live at peace with others. Trusting God does not mean doing nothing."
+      ]
+    ],
+    "We know that our calls haven't been returned. We don't necessarily know why. People may be overwhelmed, avoiding a difficult conversation, or dealing with circumstances we cannot see.\nWe can confess our anger and resentment, receive His forgiveness, and ask Him to quiet our troubled hearts.\nPeople may let us down, but God's love for us in Christ remains certain. Your peace does not have to wait for someone to return your call.",
+    "Assuming that another person is deliberately ignoring you or doesn't care when you don't know their reasons.\nTreating fear about what might happen as if it were an established fact.\nPromising that God will resolve the problem by a certain time or in the way you want.\nSuggesting that trusting God means tolerating mistreatment or giving up reasonable efforts to obtain help.",
+    "Heavenly Father, You see my unanswered requests and know the frustration and fear I carry. Keep me from bitterness and from imagining the worst. Give me wisdom to know what to do next, courage to act with kindness, and patience while I wait. Forgive me when my anger gets the better of me. Help me rest in the assurance of Your love for me in Christ, even while this problem remains unresolved. In Jesus' name. Amen.",
+    "Follow up calmly, try another means of contact, or seek help from someone else if necessary. Be clear about what you need without making accusations.\nIf appropriate, send a short message asking for a specific response time or deadline: “I'd like to resolve this together. Could we talk this week?”\nHaving taken the appropriate steps, entrust what is beyond your control to God. Refuse to rehearse the worst possible outcome or build a case against someone whose motives are unknown.",
+    "If the unanswered request concerns immediate danger, do not wait for a callback; seek emergency help (911 in Canada). For serious or time-sensitive problems, contact another appropriate source of help. If anxiety or sleeplessness persists or interferes with daily life, consider speaking with a doctor or counsellor as well as seeking pastoral support."
+  ]
+}
 ]
