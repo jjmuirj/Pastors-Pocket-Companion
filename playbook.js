@@ -12,7 +12,10 @@ function library(themes,entries,input){
 }
 function guideView(e,esc,large){
  const labels=['Opening words','Questions to ask','Scripture and pastoral application','Words to offer','What to avoid','Prayer','Next steps','When to get help'];
- return '<article class="read '+(large?'large':'')+'"><p>'+esc(e.intro)+'</p>'+(e.section==='theme-54'?safety:'')+'<div class="actions">'+[1,2,5,7].map((i,k)=>'<button class="btn" data-target="part'+i+'">'+['Questions','Scripture','Prayer','Referral'][k]+'</button>').join('')+'</div>'+e.parts.map((v,i)=>'<h2 tabindex="-1" style="scroll-margin-top:6rem" id="part'+i+'">'+labels[i]+'</h2>'+(i===2?v.map(([r,s])=>'<div class="refs"><a target="_blank" rel="noopener" href="https://www.biblegateway.com/passage/?version=CSB&amp;search='+encodeURIComponent(r.replaceAll('–','-'))+'">'+esc(r)+' · CSB online ↗</a></div><p>'+esc(s)+'</p>').join(''):[1,3,4,6].includes(i)?'<ul>'+v.split(/\n+/).map(l=>'<li>'+esc(l)+'</li>').join('')+'</ul>':v.split(/\n+/).map(l=>'<p>'+esc(l)+'</p>').join(''))).join('')+'</article>'
+ const support='<article class="read '+(large?'large':'')+'"><p>'+esc(e.intro)+'</p>'+(e.section==='theme-54'?safety:'')+'<div class="actions">'+[1,2,5,7].map((i,k)=>'<button class="btn" data-target="part'+i+'">'+['Questions','Scripture','Prayer','Referral'][k]+'</button>').join('')+'</div>'+e.parts.map((v,i)=>'<h2 tabindex="-1" style="scroll-margin-top:6rem" id="part'+i+'">'+labels[i]+'</h2>'+(i===2?v.map(([r,s])=>'<div class="refs"><a target="_blank" rel="noopener" href="https://www.biblegateway.com/passage/?version=CSB&amp;search='+encodeURIComponent(r.replaceAll('–','-'))+'">'+esc(r)+' · CSB online ↗</a></div><p>'+esc(s)+'</p>').join(''):[1,3,4,6].includes(i)?'<ul>'+v.split(/\n+/).map(l=>'<li>'+esc(l)+'</li>').join('')+'</ul>':v.split(/\n+/).map(l=>'<p>'+esc(l)+'</p>').join(''))).join('')+'</article>'
+ if(!e.reflection)return support;
+ return '<article class="read '+(large?'large':'')+'">'+e.reflection.map(([label,paragraph])=>'<h2>'+esc(label)+'</h2><p>'+esc(paragraph)+'</p>').join('')+'</article><details class="read"><summary>Additional pastoral helps and Scripture references</summary>'+support+'</details>';
+
 }
 function bindJumps(){
  document.querySelectorAll('[data-target]').forEach(b=>b.onclick=()=>{const h=document.getElementById(b.dataset.target);h.focus();h.scrollIntoView()})

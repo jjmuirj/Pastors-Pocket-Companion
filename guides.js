@@ -3851,52 +3851,83 @@ window.guides=[
  },
  {
   "id": "guide-110",
-  "title": "When Calls for Help Go Unanswered",
+  "title": "When Calls Aren’t Returned — Frustration and Fear While Waiting for an Issue to Be Addressed",
   "theme": "ANXIETY & FEAR",
   "section": "theme-16",
   "refs": [
-    "PROVERBS 18:17",
-    "PSALM 13:1",
-    "1 PETER 5:7",
-    "HEBREWS 13:5",
-    "PROVERBS 4:23",
-    "ROMANS 12:18"
+   "PROVERBS 18:2",
+   "PROVERBS 18:17",
+   "PSALM 13:1",
+   "1 PETER 5:7",
+   "HEBREWS 13:5",
+   "PROVERBS 4:23",
+   "ROMANS 12:18"
   ],
   "intro": "Frustration, fear and uncertainty while waiting for a problem to be resolved.",
   "parts": [
-    "You've reached out, left messages and waited for a response. The problem remains unresolved. Alongside the frustration, there may be a growing fear that you're being ignored, that no one cares, or that the situation will never be resolved.\n\nThe uncertainty itself can become more distressing than the original problem. When people are silent, our minds tend to fill that silence with the worst possible explanations.",
-    "What has happened so far? What requests have gone unanswered?\nWhat are you afraid the silence might mean? What do you actually know, and what are you assuming?\nWhat reasonable next step is still available to you?",
+   "You've reached out, left messages and waited for a response. The problem remains unresolved. Alongside the frustration, there may be a growing fear that you're being ignored, that no one cares, or that the situation will never be resolved.\n\nThe uncertainty itself can become more distressing than the original problem. When people are silent, our minds tend to fill that silence with the worst possible explanations.",
+   "What has happened so far? What requests have gone unanswered?\nWhat are you afraid the silence might mean? What do you actually know, and what are you assuming?\nWhat reasonable next step is still available to you?",
+   [
     [
-      [
-        "PROVERBS 18:17",
-        "An account can seem convincing until we hear the other side. Our frustration is real, but we need not assume that our fears are facts or assign motives to others without evidence."
-      ],
-      [
-        "PSALM 13:1",
-        "David speaks honestly to God about his distress. We, too, can bring our frustration, disappointment and fear before our heavenly Father."
-      ],
-      [
-        "1 PETER 5:7",
-        "No concern is too small to bring before God. He invites us to cast our cares on Him because He cares for us."
-      ],
-      [
-        "HEBREWS 13:5",
-        "God's care is not measured by how quickly our problems are resolved. We have the assurance of His love in Christ, who gave Himself for us. Even when we cannot see how God is working, His promise remains: He will never leave or abandon us."
-      ],
-      [
-        "PROVERBS 4:23",
-        "Bitterness keeps replaying the offence. Anxiety keeps imagining the catastrophe. When those thoughts return, acknowledge them before God rather than continually rehearsing them."
-      ],
-      [
-        "ROMANS 12:18",
-        "As far as it depends on us, we are to live at peace with others. Trusting God does not mean doing nothing."
-      ]
+     "PROVERBS 18:2",
+     "Do not mistake our own opinions for understanding. Hold the frustration as real and the motive as unknown."
     ],
-    "We know that our calls haven't been returned. We don't necessarily know why. People may be overwhelmed, avoiding a difficult conversation, or dealing with circumstances we cannot see.\nWe can confess our anger and resentment, receive His forgiveness, and ask Him to quiet our troubled hearts.\nPeople may let us down, but God's love for us in Christ remains certain. Your peace does not have to wait for someone to return your call.",
-    "Assuming that another person is deliberately ignoring you or doesn't care when you don't know their reasons.\nTreating fear about what might happen as if it were an established fact.\nPromising that God will resolve the problem by a certain time or in the way you want.\nSuggesting that trusting God means tolerating mistreatment or giving up reasonable efforts to obtain help.",
-    "Heavenly Father, You see my unanswered requests and know the frustration and fear I carry. Keep me from bitterness and from imagining the worst. Give me wisdom to know what to do next, courage to act with kindness, and patience while I wait. Forgive me when my anger gets the better of me. Help me rest in the assurance of Your love for me in Christ, even while this problem remains unresolved. In Jesus' name. Amen.",
-    "Follow up calmly, try another means of contact, or seek help from someone else if necessary. Be clear about what you need without making accusations.\nIf appropriate, send a short message asking for a specific response time or deadline: “I'd like to resolve this together. Could we talk this week?”\nHaving taken the appropriate steps, entrust what is beyond your control to God. Refuse to rehearse the worst possible outcome or build a case against someone whose motives are unknown.",
-    "If the unanswered request concerns immediate danger, do not wait for a callback; seek emergency help (911 in Canada). For serious or time-sensitive problems, contact another appropriate source of help. If anxiety or sleeplessness persists or interferes with daily life, consider speaking with a doctor or counsellor as well as seeking pastoral support."
+    [
+     "PROVERBS 18:17",
+     "An account can seem convincing until we hear the other side. Our frustration is real, but we need not assume that our fears are facts or assign motives to others without evidence."
+    ],
+    [
+     "PSALM 13:1",
+     "David speaks honestly to God about his distress. We, too, can bring our frustration, disappointment and fear before our heavenly Father."
+    ],
+    [
+     "1 PETER 5:7",
+     "No concern is too small to bring before God. He invites us to cast our cares on Him because He cares for us."
+    ],
+    [
+     "HEBREWS 13:5",
+     "God's care is not measured by how quickly our problems are resolved. We have the assurance of His love in Christ, who gave Himself for us. Even when we cannot see how God is working, His promise remains: He will never leave or abandon us."
+    ],
+    [
+     "PROVERBS 4:23",
+     "Bitterness keeps replaying the offence. Anxiety keeps imagining the catastrophe. When those thoughts return, acknowledge them before God rather than continually rehearsing them."
+    ],
+    [
+     "ROMANS 12:18",
+     "As far as it depends on us, we are to live at peace with others. Trusting God does not mean doing nothing."
+    ]
+   ],
+   "We know that our calls haven't been returned. We don't necessarily know why. People may be overwhelmed, avoiding a difficult conversation, or dealing with circumstances we cannot see.\nWe can confess our anger and resentment, receive His forgiveness, and ask Him to quiet our troubled hearts.\nPeople may let us down, but God's love for us in Christ remains certain. Your peace does not have to wait for someone to return your call.",
+   "Assuming that another person is deliberately ignoring you or doesn't care when you don't know their reasons.\nTreating fear about what might happen as if it were an established fact.\nPromising that God will resolve the problem by a certain time or in the way you want.\nSuggesting that trusting God means tolerating mistreatment or giving up reasonable efforts to obtain help.",
+   "Heavenly Father, You see my unanswered requests and know the frustration and fear I carry. Keep me from bitterness and from imagining the worst. Give me wisdom to know what to do next, courage to act with kindness, and patience while I wait. Forgive me when my anger gets the better of me. Help me rest in the assurance of Your love for me in Christ, even while this problem remains unresolved. In Jesus' name. Amen.",
+   "Follow up calmly, try another means of contact, or seek help from someone else if necessary. Be clear about what you need without making accusations.\nIf appropriate, send a short message asking for a specific response time or deadline: “I'd like to resolve this together. Could we talk this week?”\nHaving taken the appropriate steps, entrust what is beyond your control to God. Refuse to rehearse the worst possible outcome or build a case against someone whose motives are unknown.",
+   "If the unanswered request concerns immediate danger, do not wait for a callback; seek emergency help (911 in Canada). For serious or time-sensitive problems, contact another appropriate source of help. If anxiety or sleeplessness persists or interferes with daily life, consider speaking with a doctor or counsellor as well as seeking pastoral support."
+  ],
+  "reflection": [
+   [
+    "Opening, naming it plainly",
+    "Let's be honest about what's happening. You've reached out. You've left messages. And there's been silence. That silence is doing something to you — there's frustration, because the issue still needs addressing, and underneath it there's fear: Am I being avoided? Did I say something wrong? Will this ever get dealt with? That fear grows in the dark, because silence lets your mind fill in the worst explanation."
+   ],
+   [
+    "Separating fact from imagination",
+    "Here's what we actually know: the calls haven't been returned. That's the fact. Everything else — they're angry, they don't care, they're hoping I'll go away — that's interpretation, and right now we don't have evidence for it. They may be overwhelmed, ashamed, avoiding a hard conversation, or dealing with something you can't see. Scripture warns us here: 'A fool does not delight in understanding, but only wants to show off his opinions' (Proverbs 18:2, CSB) — and the flip side is just as true: we suffer when we settle on an explanation we haven't actually heard. So we hold the frustration as real, and we hold the motive as unknown."
+   ],
+   [
+    "Bringing it to God instead of letting it curdle",
+    "David knew this exact feeling — waiting on an answer that didn't come. 'How long, LORD? Will you forget me forever? How long will you hide your face from me?' (Psalm 13:1, CSB). Notice he doesn't pretend. He says it to God, out loud. That's what lament is: taking the frustration and the fear to the one Person who always answers, instead of rehearsing it at 2 a.m. And God's promise stands underneath the waiting: 'I will never leave you or abandon you' (Hebrews 13:5, CSB). People may go silent. He doesn't."
+   ],
+   [
+    "Guarding your heart while you wait",
+    "'Guard your heart above all else, for it is the source of life' (Proverbs 4:23, CSB). The danger in unreturned calls isn't just the unresolved issue — it's what the waiting does to you. Bitterness rehearses the offence. Anxiety rehearses the catastrophe. So when the thoughts start looping, name them: 'Lord, I'm frustrated, and I'm afraid I'm being shut out. I give You both.' Then refuse to build a case against someone who hasn't spoken yet."
+   ],
+   [
+    "A clear, calm next step",
+    "Waiting on God doesn't mean doing nothing. It means acting once, clearly, and then resting. So: one more attempt, through a different channel if the first isn't working — a short, kind message that names the issue, asks for a time to talk, and gives a gentle deadline: 'I'd like to resolve this together. Could we talk this week?' No accusation, no mind-reading. Then, having done your part — 'If possible, as far as it depends on you, live at peace with everyone' (Romans 12:18, CSB) — you release the outcome. Their response is theirs. Your peace doesn't have to wait for their callback."
+   ],
+   [
+    "Closing prayer",
+    "Lord, You see the unanswered messages and the issue still hanging. You know the frustration, and You know the fear underneath it. Keep this heart from bitterness and from imagining the worst. Give wisdom for the next step, courage to take it kindly, and rest in the meantime — because even when people are silent, You are not. Amen."
+   ]
   ]
-}
+ }
 ]
